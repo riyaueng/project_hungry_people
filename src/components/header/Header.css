@@ -1,0 +1,32 @@
+header {
+  color: white;
+}
+
+.wrapper_bg {
+  position: relative;
+  background-image: url("../../../public/img/header_bg_fish.png");
+  background-size: cover;
+  background-position: center;
+  width: 100vw;
+  height: 100vh;
+  z-index: -2;
+}
+
+.color_overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(100, 100, 100, 0.6);
+  mix-blend-mode: multiply;
+  z-index: -1;
+}
+
+.section_hero {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+}

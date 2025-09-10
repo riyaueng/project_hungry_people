@@ -1,0 +1,17 @@
+.wrapper_navbar {
+  width: 52vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 4rem;
+  margin: 0 auto;
+  padding: 2rem 0;
+  text-transform: uppercase;
+}
+
+.div_nav_text {
+  height: 2.5rem;
+  display: flex;
+  align-items: end;
+  gap: 6rem;
+}
