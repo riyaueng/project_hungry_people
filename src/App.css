@@ -2,3 +2,11 @@
   margin: 0 auto;
   text-align: center;
 }
+
+main {
+  height: 87vh;
+}
+
+html {
+  scroll-behavior: smooth;
+}

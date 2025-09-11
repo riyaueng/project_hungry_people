@@ -1,0 +1,12 @@
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 6.25rem;
+  background-color: var(--footer-color);
+  color: rgba(100, 100, 100, 0.8);
+}
+
+footer span {
+  font-weight: 700;
+}

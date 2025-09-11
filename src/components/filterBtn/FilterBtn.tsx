@@ -2,7 +2,7 @@ import React from "react"
 
 interface FilterBtnProps {
   text: string
-  onClick?: undefined
+  onClick?: React.MouseEventHandler<HTMLButtonElement>
 }
 
 export default function FilterBtn(props: FilterBtnProps) {
